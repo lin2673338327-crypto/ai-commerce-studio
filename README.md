@@ -4,11 +4,13 @@
 
 Vue 3 / FastAPI / PostgreSQL / MinIO
 
-[查看恢复案例](docs/case-study.md) · [阅读离线测试](backend/test_recovery.py) · [查看登录页](screenshots/login.png)
+[查看恢复案例](docs/case-study.md) · [阅读离线测试](backend/test_recovery.py) · [查看登录页](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/ai-commerce-studio@33967da3f244b26f3751c1e6dd8f14f73d6496c4/screenshots/login.png) · [登录页原图](screenshots/login.png)
 
 工作台截图使用**测试数据**，展示模拟生成会话。
 
-![商品主图工作台](screenshots/workbench.png)
+![商品主图工作台](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/ai-commerce-studio@33967da3f244b26f3751c1e6dd8f14f73d6496c4/screenshots/workbench.png)
+
+[查看大图](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/ai-commerce-studio@33967da3f244b26f3751c1e6dd8f14f73d6496c4/screenshots/workbench.png) · [仓库原图](screenshots/workbench.png)
 
 ## 一张图片要经过哪些步骤？
 
