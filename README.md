@@ -4,9 +4,17 @@
 
 Vue 3 / FastAPI / PostgreSQL / MinIO
 
-[查看恢复案例](docs/case-study.md) · [阅读离线测试](backend/test_recovery.py) · [查看登录页](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/ai-commerce-studio@33967da3f244b26f3751c1e6dd8f14f73d6496c4/screenshots/login.png) · [登录页原图](screenshots/login.png)
+[系统架构与目录](docs/architecture.md) · [查看恢复案例](docs/case-study.md) · [阅读离线测试](backend/test_recovery.py) · [查看登录页](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/ai-commerce-studio@33967da3f244b26f3751c1e6dd8f14f73d6496c4/screenshots/login.png) · [登录页原图](screenshots/login.png)
 
-工作台截图使用**测试数据**，展示模拟生成会话。
+## 商品主图制作示例
+
+以下是商品录入示例（测试数据），工作台截图来自模拟会话。
+
+| 操作 | 示例 |
+|---|---|
+| 填写商品属性 | 米白帆布托特包，棕色提手，正面有外袋 |
+| 确认画面要求 | 浅灰背景，正面居中，保留提手和外袋，不添加文字 |
+| 验收素材 | 核对款式和颜色，再确认图片已保存 |
 
 ![商品主图工作台](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/ai-commerce-studio@33967da3f244b26f3751c1e6dd8f14f73d6496c4/screenshots/workbench.png)
 
