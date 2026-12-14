@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500">
+<defs>
+<linearGradient id="body"><stop stop-color="#50347a"/><stop offset=".07" stop-color="#997bbd"/><stop offset=".18" stop-color="#ede4ff"/><stop offset=".35" stop-color="#d3bcf6"/><stop offset=".7" stop-color="#9e7bd3"/><stop offset=".91" stop-color="#815ab6"/><stop offset=".98" stop-color="#b495e3"/><stop offset="1" stop-color="#482a76"/></linearGradient>
+<linearGradient id="cap"><stop stop-color="#171237"/><stop offset=".2" stop-color="#4b4277"/><stop offset=".32" stop-color="#27224f"/><stop offset=".85" stop-color="#110d30"/><stop offset="1" stop-color="#453775"/></linearGradient>
+<linearGradient id="base"><stop stop-color="#5448ab"/><stop offset=".4" stop-color="#9886fe"/><stop offset="1" stop-color="#483691"/></linearGradient>
+<linearGradient id="label" x2="0" y2="1"><stop stop-color="white" stop-opacity=".45"/><stop offset=".18" stop-color="#fff" stop-opacity="0"/><stop offset=".83" stop-color="#29175a" stop-opacity="0"/><stop offset="1" stop-color="#230d50" stop-opacity=".65"/></linearGradient>
+<filter id="soft" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<circle cx="300" cy="225" r="197" fill="#b2a9ff" opacity=".18"/>
+<g stroke="#fff" fill="none" opacity=".35"><circle cx="300" cy="225" r="197"/><ellipse cx="300" cy="235" rx="279" ry="94" transform="rotate(-25 300 235)"/></g>
+<path d="M67 412v125h466V412" fill="url(#base)"/><ellipse cx="300" cy="412" rx="233" ry="54" fill="#c1b6ff"/><ellipse cx="322" cy="408" rx="158" ry="24" fill="#2d205e" filter="url(#soft)" opacity=".65"/>
+<g transform="translate(281 0)"><path d="M-82 178Q-82 155 -49 145L-36 134V89H36V134L49 145Q82 155 82 178V381Q82 402 0 402T-82 381Z" fill="url(#body)"/>
+<rect x="-82" y="153" width="164" height="248" rx="23" fill="url(#label)"/>
+<rect x="-42" y="56" width="84" height="85" rx="9" fill="url(#cap)"/><ellipse cy="60" rx="41" ry="5" fill="#696096"/>
+<path d="M-41 135Q0 141 41 135" stroke="#d3b1ff" stroke-width="2" fill="none"/>
+<g fill="#2b1b51" font-family="Georgia" text-anchor="middle"><text y="229" font-size="35" letter-spacing="3">LŪMA</text><text y="253" font-family="Arial" font-size="9" letter-spacing="2">VIOLET MIST</text><text y="358" font-family="Arial" font-size="10">100 ML</text></g></g>
+<g transform="translate(401 302)"><rect y="35" width="121" height="84" x="-60" rx="15" fill="url(#body)"/><rect width="123" height="42" x="-61" rx="7" fill="url(#cap)"/><ellipse rx="61" ry="7" fill="#514871"/><text text-anchor="middle" fill="#291a50" font-family="Georgia" y="83" font-size="21" letter-spacing="3">LŪMA</text></g>
+<g fill="#f8f4ff"><path id="star" d="M137 90q2 23 23 25-21 2-23 25-2-23-23-25 21-2 23-25"/><use href="#star" x="306" y="72"/></g>
+<g fill="none" stroke="#fff" stroke-width="2" opacity=".8"><path d="M81 70V42h28M490 42h28v28M81 344v28h28M518 344v28h-28"/></g>
+</svg>
